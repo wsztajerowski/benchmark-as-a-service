@@ -22,7 +22,7 @@
              (-Dbaas.sourceRepo=$GITHUB_REPOSITORY), so a fork's CLI fetches the fork's runner. -->
         <baas.sourceRepo>wsztajerowski/benchmark-as-a-service</baas.sourceRepo>
         <!-- plugin versions -->
-        <maven-test-plugins.version>3.6.1</maven-test-plugins.version>
+        <maven-test-plugins.version>3.7.0</maven-test-plugins.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
         <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
@@ -31,7 +31,7 @@
         <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
         <!-- dependency versions -->
         <junit.bom.version>6.1.3</junit.bom.version>
-        <awssdk.java.bom.version>2.59.16</awssdk.java.bom.version>
+        <awssdk.java.bom.version>2.61.3</awssdk.java.bom.version>
         <testcontainers.bom.version>2.0.5</testcontainers.bom.version>
         <assertj.version>3.27.7</assertj.version>
         <json.version>20260814</json.version>
@@ -40,7 +40,7 @@
         <gson.version>2.15.0</gson.version>
         <picocli.version>4.7.7</picocli.version>
         <slf4j.version>2.0.20</slf4j.version>
-        <jackson-dataformat-yaml.version>2.23.0</jackson-dataformat-yaml.version>
+        <jackson-dataformat-yaml.version>2.23.1</jackson-dataformat-yaml.version>
     </properties>
     <distributionManagement>
         <repository>
